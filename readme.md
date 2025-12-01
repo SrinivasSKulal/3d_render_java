@@ -1,6 +1,6 @@
 
 # **Simple Java Software-Rendered 3D Engine**
-
+![Source](http://blog.rogach.org/2015/08/how-to-create-your-own-simple-3d-render.html)
 A minimal 3D renderer built from scratch in Java using pure software rasterization and Swing.
 This project demonstrates the fundamentals of 3D transformations, triangle rasterization, barycentric filling, rotation matrices, and basic rendering pipelines.
 
